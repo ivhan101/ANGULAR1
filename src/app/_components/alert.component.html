@@ -1,0 +1,8 @@
+1  <div *ngIf="alerts.length" class="container">
+2      <div class="m-3">
+3          <div *ngFor="let alert of alerts" class="{{cssClasses(alert)}}">
+4              <span [innerHTML]="alert.message"></span>
+5              <button class="btn-close" (click)="removeAlert(alert)"></button>
+6          </div>
+7      </div>
+8  </div>
